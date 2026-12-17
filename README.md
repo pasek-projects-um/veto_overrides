@@ -2,6 +2,12 @@
 
 **Status: preliminary research release (v0.1.0, December 17, 2026).** This is a working, publicly inspectable historical audit. It is **not** a fully adjudicated or independently certified census of presidential veto overrides.
 
+## Research provenance and AI assistance
+
+**This is a human-directed, substantially AI-assisted research project.** Josh Pasek initiated the research, supplied Voteview data, directed the historical comparisons and methodological decisions, and authorized this preliminary release. OpenAI's ChatGPT assisted with data processing and linkage, historical source discovery and candidate transcriptions, audit annotations, timing calculations, analysis code, documentation, and repository preparation.
+
+AI-generated historical transcriptions, source locators, and verification notes may contain errors, including incorrect citations or assertions of verification that are not supported by direct inspection. They have not all been independently checked by a human against the original congressional records. The automated integrity checks establish internal consistency, not historical accuracy or completeness. Readers should treat this release as a research aid and independently verify observations supporting substantive historical claims. Corrections with primary-source references are welcome.
+
 ## Data
 
 **Canonical dataset:** [`data/veto_master_audit.csv`](data/veto_master_audit.csv)
